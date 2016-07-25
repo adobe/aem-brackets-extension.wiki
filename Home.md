@@ -1,1 +1,1 @@
-Welcome to the aem-sightly-brackets-extension wiki!
+Welcome to the aem-brackets-extension wiki!
