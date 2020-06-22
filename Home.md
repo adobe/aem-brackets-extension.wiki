@@ -1,1 +1,1 @@
-Welcome to the aem-brackets-extension wiki!
+https://hackerone.com/juno_hacker  hackerone
